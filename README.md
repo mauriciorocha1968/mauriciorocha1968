@@ -21,18 +21,6 @@
     <a href="https://www.typescriptlang.org/" target="_blank" rel="noopener noreferrer">
       <img align="center" alt="Mfr-Typescript" height="30" width="40"  src="https://github.com/mauriciorocha1968/mauriciorocha1968/blob/main/Imagens/typescript-svgrepo-com.svg">  
     </a>
-    <a href="https://nodejs.org/en/" target="_blank" rel="noopener noreferrer">
-      <img align="center" alt="Mfr-Node" height="30" width="40"  src="https://github.com/mauriciorocha1968/mauriciorocha1968/blob/main/Imagens/nodejs-icon-svgrepo-com.svg">
-    </a>
-    <a href="https://nextjs.org/" target="_blank" rel="noopener noreferrer">
-      <img align="center" alt="Mfr-Next" height="30" width="40"  src="https://github.com/mauriciorocha1968/mauriciorocha1968/blob/main/Imagens/next-js-svgrepo-com.svg">
-    </a>
-    <a href="https://reactnative.dev/" target="_blank" rel="noopener noreferrer">
-      <img align="center" alt="Mfr-ReactNative" height="30" width="40"  src="https://github.com/mauriciorocha1968/mauriciorocha1968/blob/main/Imagens/react-svgrepo-com.svg">
-    </a>
-    <a href="https://www.devexpress.com/" target="_blank" rel="noopener noreferrer">
-      <img align="center" alt="Mfr-DevExpress" height="30" width="30"  src="https://github.com/mauriciorocha1968/mauriciorocha1968/blob/main/Imagens/devexpress.png" style="border-radius: 100%" >
-    </a>
   </div>
   <br/>
   <div align="center" >
