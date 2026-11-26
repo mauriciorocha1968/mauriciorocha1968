@@ -65,7 +65,7 @@
 
 ## Maurício Fernandes da Rocha
 
-- Diretor da [KMInova](https://kminova.dev).
+- Diretor da [KMInova](https://kminova.com.br) e  [F2MT](https://f2mt.com.br) 
 - Consultoria em informática com desenvolvimento de sistemas utilizando Node.js, Nest.js, React, React Native, Typescript, Delphi e C#.
 - Banco de dados relacionais como Postgree, MS-SQL Server, Oracle, MySql, Firebird.
 - Banco de dados NoSQL como MongoDB e Firebase.
