@@ -21,7 +21,7 @@ São Paulo, Brasil · Análise e Desenvolvimento de Sistemas (BandTec) · mais d
 
 ## Linguagens no código
 
-Participação medida pelo GitHub nos repositórios da conta, públicos e privados. O fluxo semanal regrava este bloco quando a proporção muda.
+Participação medida pelo GitHub nos repositórios da conta, públicos e privados. O fluxo semanal regrava a grade e o gráfico quando a proporção muda.
 
 <!-- LINGUAGENS:INICIO -->
 | Linguagem | Participação |

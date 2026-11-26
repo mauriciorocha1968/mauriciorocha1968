@@ -25,7 +25,7 @@ jobs:
 
       - name: Publicar README
         run: |
-          git add README.md
+          git add README.md Imagens/linguagens.svg
           git diff --cached --quiet && exit 0
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Atualiza a participação das linguagens no perfil."
           git push
