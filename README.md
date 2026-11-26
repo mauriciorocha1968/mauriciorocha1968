@@ -67,7 +67,7 @@
 
 - Diretor da [KMInova](https://kminova.dev).
 - Consultoria em informática com desenvolvimento de sistemas utilizando Node.js, Nest.js, React, React Native, Typescript, Delphi e C#.
-- Banco de dados relacionais como MS-SQL Server, Oracle, MySql, Firebird.
+- Banco de dados relacionais como Postgree, MS-SQL Server, Oracle, MySql, Firebird.
 - Banco de dados NoSQL como MongoDB e Firebase.
 
 #### Objetivo
@@ -84,5 +84,5 @@
 
 ### Clientes
 
-- [Produsoft](https://produsoft.com.br) Sistema de Gestão de Frotas e Transportes
+- [F2MT](https://f2mt.com.br) Sistema de Gestão de Frotas e Transportes
 - [Evolution Grupo](http://evolutiongrupo.com.br) Jogos de Poker on Line - (PPPoker)
