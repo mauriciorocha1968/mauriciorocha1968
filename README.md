@@ -24,7 +24,19 @@ São Paulo, Brasil · Análise e Desenvolvimento de Sistemas (BandTec) · mais d
 Participação medida pelo GitHub nos repositórios da conta, públicos e privados. O fluxo semanal regrava este bloco quando a proporção muda.
 
 <!-- LINGUAGENS:INICIO -->
-A primeira leitura entra depois que o acesso aos repositórios estiver configurado.
+| Linguagem | Participação |
+| --- | ---: |
+| Pascal | 87,4% |
+| C# | 5,8% |
+| CSS | 4,2% |
+| HTML | 0,8% |
+| TypeScript | 0,6% |
+| TSQL | 0,6% |
+| PLpgSQL | 0,5% |
+| PowerShell | 0,1% |
+| Outras | 0,2% |
+
+Atualizado em 26 nov 2026.
 <!-- LINGUAGENS:FIM -->
 
 ## Atuação
