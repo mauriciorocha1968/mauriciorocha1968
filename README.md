@@ -24,19 +24,31 @@ São Paulo, Brasil · Análise e Desenvolvimento de Sistemas (BandTec) · mais d
 Participação medida pelo GitHub nos repositórios da conta, públicos e privados. O fluxo semanal regrava a grade e o gráfico quando a proporção muda.
 
 <!-- LINGUAGENS:INICIO -->
-| Linguagem | Participação |
-| --- | ---: |
-| Pascal | 87,4% |
-| C# | 5,8% |
-| CSS | 4,2% |
-| HTML | 0,8% |
-| TypeScript | 0,6% |
-| TSQL | 0,6% |
-| PLpgSQL | 0,5% |
-| PowerShell | 0,1% |
-| Outras | 0,2% |
+<table>
+<tr>
+<td valign="top">
+
+<table>
+<tr><th align="left">Linguagem</th><th align="right">Participação</th></tr>
+<tr><td>Pascal</td><td align="right">87,4%</td></tr>
+<tr><td>C#</td><td align="right">5,8%</td></tr>
+<tr><td>CSS</td><td align="right">4,2%</td></tr>
+<tr><td>HTML</td><td align="right">0,8%</td></tr>
+<tr><td>TypeScript</td><td align="right">0,6%</td></tr>
+<tr><td>TSQL</td><td align="right">0,6%</td></tr>
+<tr><td>PLpgSQL</td><td align="right">0,5%</td></tr>
+<tr><td>PowerShell</td><td align="right">0,1%</td></tr>
+<tr><td>Outras</td><td align="right">0,2%</td></tr>
+</table>
 
 Atualizado em 26 nov 2026.
+
+</td>
+<td valign="top">
+<img src="Imagens/linguagens.svg" alt="Pascal 87,4%, C# 5,8%, CSS 4,2%, HTML 0,8%, TypeScript 0,6%, TSQL 0,6%, PLpgSQL 0,5%, PowerShell 0,1%, Outras 0,2%" width="460">
+</td>
+</tr>
+</table>
 <!-- LINGUAGENS:FIM -->
 
 ## Atuação

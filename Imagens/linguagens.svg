@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320" role="img">
+<rect width="480" height="320" rx="8" fill="#161b22"/>
+<text x="16" y="36" fill="#e6edf3" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">Pascal</text>
+<rect x="128" y="22" width="250" height="16" rx="4" fill="#21262d"/>
+<rect x="128" y="22" width="218.6" height="16" rx="4" fill="#E3F171"/>
+<text x="388" y="35" fill="#e6edf3" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">87,4%</text>
+<text x="16" y="68" fill="#e6edf3" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">C#</text>
+<rect x="128" y="54" width="250" height="16" rx="4" fill="#21262d"/>
+<rect x="128" y="54" width="14.4" height="16" rx="4" fill="#178600"/>
+<text x="388" y="67" fill="#e6edf3" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">5,8%</text>
+<text x="16" y="100" fill="#e6edf3" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">CSS</text>
+<rect x="128" y="86" width="250" height="16" rx="4" fill="#21262d"/>
+<rect x="128" y="86" width="10.4" height="16" rx="4" fill="#663399"/>
+<text x="388" y="99" fill="#e6edf3" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">4,2%</text>
+<text x="16" y="132" fill="#e6edf3" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">HTML</text>
+<rect x="128" y="118" width="250" height="16" rx="4" fill="#21262d"/>
+<rect x="128" y="118" width="2.0" height="16" rx="4" fill="#e34c26"/>
+<text x="388" y="131" fill="#e6edf3" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">0,8%</text>
+<text x="16" y="164" fill="#e6edf3" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">TypeScript</text>
+<rect x="128" y="150" width="250" height="16" rx="4" fill="#21262d"/>
+<rect x="128" y="150" width="2.0" height="16" rx="4" fill="#3178c6"/>
+<text x="388" y="163" fill="#e6edf3" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">0,6%</text>
+<text x="16" y="196" fill="#e6edf3" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">TSQL</text>
+<rect x="128" y="182" width="250" height="16" rx="4" fill="#21262d"/>
+<rect x="128" y="182" width="2.0" height="16" rx="4" fill="#e38c00"/>
+<text x="388" y="195" fill="#e6edf3" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">0,6%</text>
+<text x="16" y="228" fill="#e6edf3" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">PLpgSQL</text>
+<rect x="128" y="214" width="250" height="16" rx="4" fill="#21262d"/>
+<rect x="128" y="214" width="2.0" height="16" rx="4" fill="#336790"/>
+<text x="388" y="227" fill="#e6edf3" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">0,5%</text>
+<text x="16" y="260" fill="#e6edf3" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">PowerShell</text>
+<rect x="128" y="246" width="250" height="16" rx="4" fill="#21262d"/>
+<rect x="128" y="246" width="2.0" height="16" rx="4" fill="#012456"/>
+<text x="388" y="259" fill="#e6edf3" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">0,1%</text>
+<text x="16" y="292" fill="#e6edf3" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">Outras</text>
+<rect x="128" y="278" width="250" height="16" rx="4" fill="#21262d"/>
+<rect x="128" y="278" width="2.0" height="16" rx="4" fill="#8b949e"/>
+<text x="388" y="291" fill="#e6edf3" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">0,2%</text>
+</svg>
