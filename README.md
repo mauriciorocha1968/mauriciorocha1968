@@ -13,10 +13,6 @@ São Paulo, Brasil · Análise e Desenvolvimento de Sistemas (BandTec) · mais d
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mauriciorochadev-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mauriciorochadev)
 [![GitHub](https://img.shields.io/badge/GitHub-mauriciorocha1968-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/mauriciorocha1968)
 
-<br>
-
-<img height="165" alt="Estatísticas do GitHub" src="https://github-readme-stats.vercel.app/api?username=mauriciorocha1968&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" />
-
 </div>
 
 ## Linguagens no código
