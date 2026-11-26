@@ -19,6 +19,14 @@ São Paulo, Brasil · Análise e Desenvolvimento de Sistemas (BandTec) · mais d
 
 </div>
 
+## Linguagens no código
+
+Participação medida pelo GitHub nos repositórios da conta, públicos e privados. O fluxo semanal regrava este bloco quando a proporção muda.
+
+<!-- LINGUAGENS:INICIO -->
+A primeira leitura entra depois que o acesso aos repositórios estiver configurado.
+<!-- LINGUAGENS:FIM -->
+
 ## Atuação
 
 Trabalho na construção e na modernização de sistemas de gestão. O núcleo atual é **C#** sobre **.NET 10**, com ASP.NET Core, Blazor, .NET MAUI e aplicações desktop. A persistência acompanha o ambiente de cada cliente: PostgreSQL, SQL Server, Oracle, MySQL e SQLite.
