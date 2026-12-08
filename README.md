@@ -26,8 +26,8 @@ Participação medida pelo GitHub nos repositórios da conta, públicos e privad
 
 <table>
 <tr><th align="left">Linguagem</th><th align="right">Participação</th></tr>
-<tr><td>Pascal</td><td align="right">87,4%</td></tr>
-<tr><td>C#</td><td align="right">5,8%</td></tr>
+<tr><td>Pascal</td><td align="right">87,0%</td></tr>
+<tr><td>C#</td><td align="right">6,1%</td></tr>
 <tr><td>CSS</td><td align="right">4,2%</td></tr>
 <tr><td>HTML</td><td align="right">0,8%</td></tr>
 <tr><td>TypeScript</td><td align="right">0,6%</td></tr>
@@ -37,11 +37,11 @@ Participação medida pelo GitHub nos repositórios da conta, públicos e privad
 <tr><td>Outras</td><td align="right">0,2%</td></tr>
 </table>
 
-Atualizado em 26 nov 2026.
+Atualizado em 07 dec 2026.
 
 </td>
 <td valign="top">
-<img src="Imagens/linguagens.svg" alt="Pascal 87,4%, C# 5,8%, CSS 4,2%, HTML 0,8%, TypeScript 0,6%, TSQL 0,6%, PLpgSQL 0,5%, PowerShell 0,1%, Outras 0,2%" width="460">
+<img src="Imagens/linguagens.svg" alt="Pascal 87,0%, C# 6,1%, CSS 4,2%, HTML 0,8%, TypeScript 0,6%, TSQL 0,6%, PLpgSQL 0,5%, PowerShell 0,1%, Outras 0,2%" width="460">
 </td>
 </tr>
 </table>

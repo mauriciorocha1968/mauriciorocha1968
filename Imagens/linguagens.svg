@@ -3,12 +3,12 @@
 <rect width="480" height="320" rx="8" fill="#161b22"/>
 <text x="16" y="36" fill="#e6edf3" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">Pascal</text>
 <rect x="128" y="22" width="250" height="16" rx="4" fill="#21262d"/>
-<rect x="128" y="22" width="218.6" height="16" rx="4" fill="#E3F171"/>
-<text x="388" y="35" fill="#e6edf3" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">87,4%</text>
+<rect x="128" y="22" width="217.6" height="16" rx="4" fill="#E3F171"/>
+<text x="388" y="35" fill="#e6edf3" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">87,0%</text>
 <text x="16" y="68" fill="#e6edf3" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">C#</text>
 <rect x="128" y="54" width="250" height="16" rx="4" fill="#21262d"/>
-<rect x="128" y="54" width="14.4" height="16" rx="4" fill="#178600"/>
-<text x="388" y="67" fill="#e6edf3" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">5,8%</text>
+<rect x="128" y="54" width="15.3" height="16" rx="4" fill="#178600"/>
+<text x="388" y="67" fill="#e6edf3" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">6,1%</text>
 <text x="16" y="100" fill="#e6edf3" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">CSS</text>
 <rect x="128" y="86" width="250" height="16" rx="4" fill="#21262d"/>
 <rect x="128" y="86" width="10.4" height="16" rx="4" fill="#663399"/>
